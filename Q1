@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    char choice;
+
+    do {
+        cout << "Enter number: ";
+        cin >> num;
+        cout << endl;
+
+        int even Sum = 0;
+
+        for (int i = 1; i <= 12; i++) {
+            cout << num << " x " << i << " = " << num * i << endl;
+        }
+
+        cout << "\n Even Results:\n";
+        for (int i = 1; i <= 12; i++) {
+            int result = num * i;
+            if (result % 2 == 0) {
+                cout << result << " ";
+                evenSum += result;
+            }
+        }
+
+        cout << "\n\n Sum of Even Results: " << evenSum << endl;
+
+        cout << "\n Do you want another table? (y/n): ";
+        cin >> choice;
+        cout << endl;
+
+    } while (choice == 'y' || choice == 'Y');
+
+    return 0;
+}
